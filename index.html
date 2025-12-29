@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gajanan Gorkantwar | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#050b14;
+      --card:#0b1526;
+      --neon:#00e5ff;
+      --text:#e6f1ff;
+      --muted:#9fb3c8;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:linear-gradient(180deg,#020617,#050b14);color:var(--text);}
+    header{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      background:radial-gradient(circle at top,#0a1d3a,#020617);
+    }
+    header h1{
+      font-size:3.2rem;
+      letter-spacing:2px;
+      color:var(--neon);
+      text-shadow:0 0 25px rgba(0,229,255,.6);
+    }
+    header p{max-width:700px;margin:20px auto;color:var(--muted);font-size:1.1rem;}
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:12px 28px;
+      border:2px solid var(--neon);
+      color:var(--neon);
+      text-decoration:none;
+      border-radius:30px;
+      transition:.3s;
+      box-shadow:0 0 20px rgba(0,229,255,.3);
+    }
+    .btn:hover{background:var(--neon);color:#000;}
+
+    section{padding:90px 10%;}
+    h2{font-size:2.2rem;margin-bottom:30px;color:var(--neon);}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;}
+    .card{
+      background:var(--card);
+      padding:25px;
+      border-radius:18px;
+      box-shadow:0 0 25px rgba(0,229,255,.08);
+      transition:.3s;
+    }
+    .card:hover{transform:translateY(-8px);box-shadow:0 0 35px rgba(0,229,255,.35);}
+
+    ul{list-style:none;}
+    ul li{margin-bottom:10px;color:var(--muted);}
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:var(--muted);
+      border-top:1px solid rgba(255,255,255,.1);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>GAJANAN GORKANTWAR</h1>
+    <p>"Like a Solo Leveling hunter — I grow stronger with every challenge."
+    <br>BCA Graduate | IT Support | Web Developer</p>
+    <a href="#projects" class="btn">View My Journey</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p style="color:var(--muted);max-width:900px;">
+    I am a BCA graduate with strong IT fundamentals, networking knowledge, and full-stack web development skills. I enjoy troubleshooting technical problems, supporting users, and building scalable web solutions. I am a quick learner who stays calm under pressure and constantly upgrades skills — just like a Solo Leveling character.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>IT & Networking</h3>
+      <ul>
+        <li>TCP/IP, DNS, VPN</li>
+        <li>LAN / WAN Basics</li>
+        <li>System & User Troubleshooting</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Programming</h3>
+      <ul>
+        <li>Python</li>
+        <li>SQL</li>
+        <li>HTML & CSS</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Concepts</h3>
+      <ul>
+        <li>OOPs</li>
+        <li>DBMS</li>
+        <li>MySQL</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Blog Website</h3>
+      <p style="color:var(--muted);">
+        A dynamic blogging platform with user authentication, post creation/editing, and comments.
+        <br><br>
+        <b>Tech:</b> HTML, CSS, MySQL, Backend Integration
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>BCA</h3>
+      <p>MGM's College of CS & IT, Nanded<br>CGPA: 8.44</p>
+    </div>
+    <div class="card">
+      <h3>HSC</h3>
+      <p>Science College, Nanded<br>59.17%</p>
+    </div>
+    <div class="card">
+      <h3>SSC</h3>
+      <p>Rajarshi Shahu Vidyalay, Nanded<br>76.80%</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="color:var(--muted);">
+    📧 gorkantwargajanan@gmail.com<br>
+    📞 +91 8767647759<br>
+    📍 Nanded, Maharashtra
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Gajanan Gorkantwar | Solo Leveling Inspired Portfolio</p>
+</footer>
+
+</body>
+</html>
